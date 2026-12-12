@@ -1,0 +1,18 @@
+{
+  "name": "SafarAI — Aqlli Sayohat Yordamchisi",
+  "short_name": "SafarAI",
+  "description": "O'zbekiston va dunyo bo'ylab shaxsiy sayohat marshrutlari, byudjet hisobi va milliy taomlar qo'llanmasi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/826/826070.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
