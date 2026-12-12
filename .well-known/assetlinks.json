@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.onrender.safar_app_pt6w.twa",
+      "sha256_cert_fingerprints": [
+        "5A:BC:DC:D5:94:BD:0D:BF:73:F8:F9:5A:C9:08:A6:A6:F2:46:44:D9:5C:4D:E1:6C:7A:EE:78:BC:DE:D5:35:95"
+      ]
+    }
+  }
+]
